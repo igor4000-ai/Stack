@@ -1,0 +1,9 @@
+[project]
+name = "Stack"
+version = "0.1.0"
+description = "Stack"
+readme = "README.md"
+requires-python = ">=3.14.3"
+dependencies = [
+    "python-dotenv>=1.0.0",
+]
